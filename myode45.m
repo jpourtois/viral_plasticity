@@ -1,4 +1,5 @@
 %% This function is a wrapper on top of the ode45 function to ensure that variable values at or below the threshold are set to 0.
+% Author: Tapan Goel
 % The function takes the odefunction, the initial and final time points,
 % initial condition, density threshold and simulation parameters as input.
 % options can be passed as an empty struct or and odeset struct with other

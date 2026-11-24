@@ -1,4 +1,5 @@
-%% Effect of parameters in model with viruses
+%% Author: Julie Pourtois
+% Figure S6: Effect of parameters in model with viruses
 
 % Define parameters
 params = FUN_params_lowS();
@@ -40,7 +41,7 @@ rmax_eq = FUN_param_eq('r0', rmax_range,y0,params);
 etamax_range = 10.^(-1:0.2:1);
 etamax_eq = FUN_param_eq('eta0', etamax_range,y0,params);
 %%
-save("sensitivity_V_results")
+save("../results/sensitivity_V_results")
 
 %% Figure
 

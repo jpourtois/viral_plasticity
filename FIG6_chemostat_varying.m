@@ -1,4 +1,8 @@
-% Figure parameters
+%% Author: Julie Pourtois
+% Script creates Figure 6: Optimal plasticity in competition simulations in a variable environment.
+
+
+%% Figure parameters
 
 set(groot, 'DefaultLineLineWidth', 2);
 set(groot, 'defaultAxesFontSize', 10);

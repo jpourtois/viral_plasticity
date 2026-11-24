@@ -1,3 +1,5 @@
+% Calculate m, eta and beta 
+
 function [m,eta,beta] = FUN_eta_beta(R, params)
 
 rhoEta = params.rhoEta;

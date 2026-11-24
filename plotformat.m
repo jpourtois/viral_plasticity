@@ -1,5 +1,5 @@
 %% Date: 09/02/2026
-%% Author: Tapan Goel, modfied 
+%% Author: Tapan Goel, modified 
 
 % This function takes a single axis handle for a line/scatter plot and
 % formats the ticks, tick labels, axis labels, legend etc

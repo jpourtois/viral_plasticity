@@ -1,4 +1,6 @@
-% This figure shows how R0-maximizing plasticity change as we vary one
+%% Author: Julie Pourtois
+
+% Figure S4 shows how R0-maximizing plasticity change as we vary one
 % parameter at a time.
 
 % Figure settings
@@ -113,8 +115,6 @@ scatter(mu_range, mu_maxR0_rhoM,'x','LineWidth', 1)
 hold on
 scatter(mu_range, mu_maxR0_rhoEta,'+','LineWidth', 1)
 set(gca,'xscale','log')
-%set(gca,'yscale','log')
-%title('Optimal \alpha for R_0')
 xlabel('Max. host growth rate $\mu_{max}$ $(d^{-1})$', "FontSize",ftsize,'Interpreter', 'latex')
 ylabel('$\mathcal{R}_0$-optimal plasticity', "FontSize",ftsize,'Interpreter', 'latex')
 ylim([0 1])

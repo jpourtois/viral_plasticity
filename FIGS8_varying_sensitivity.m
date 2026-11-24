@@ -1,4 +1,7 @@
-%% How does length of good times affect fitness of plastic vs aplastic virus?
+%% Author: Julie Pourtois
+% Figure S8
+
+%% How does length of good periods affect fitness of plastic vs aplastic virus?
 
 params = FUN_params_lowS();
 

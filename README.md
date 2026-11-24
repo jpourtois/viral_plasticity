@@ -1,6 +1,6 @@
 # README
 
-Date: 2026-11-18
+Date: 2026-11-24
 
 Analysis and figures for "Nutrient and host availability drive evolution of viral plasticity" by Julie Pourtois, Tapan Goel and Joshua Weitz. Code in Matlab and R. 
 
@@ -15,10 +15,10 @@ MATLAB_R2025b (The MathWorks, Inc. (2025). MATLAB version: 25.2.0.3055257 (R2025
 
 R version 4.4.2 (2024-10-31) -- "Pile of Leaves" ( R Core Team (2024). _R: A Language and Environment for Statistical Computing_. R Foundation for Statistical Computing, Vienna, Austria. <https://www.R-project.org/>.)
 
-- ggplot2 3.5.1 (H. Wickham. ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag New York, 2016.)\
-- ggpubr 0.6.0 (Kassambara A (2023). _ggpubr: 'ggplot2' Based Publication Ready Plots_. R package version 0.6.0, <https://CRAN.R-project.org/package=ggpubr>.)\
-- readxl 1.4.5 (Wickham H, Bryan J (2025). _readxl: Read Excel Files_. R package version 1.4.5, <https://CRAN.R-project.org/package=readxl>.)\
-- tibble 3.2.1 (Müller K, Wickham H (2023). _tibble: Simple Data Frames_. R package version 3.2.1, <https://CRAN.R-project.org/package=tibble>.)\
+- ggplot2 3.5.1 (H. Wickham. ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag New York, 2016.)
+- ggpubr 0.6.0 (Kassambara A (2023). _ggpubr: 'ggplot2' Based Publication Ready Plots_. R package version 0.6.0, <https://CRAN.R-project.org/package=ggpubr>.)
+- readxl 1.4.5 (Wickham H, Bryan J (2025). _readxl: Read Excel Files_. R package version 1.4.5, <https://CRAN.R-project.org/package=readxl>.)
+- tibble 3.2.1 (Müller K, Wickham H (2023). _tibble: Simple Data Frames_. R package version 3.2.1, <https://CRAN.R-project.org/package=tibble>.)
  
 # Figures
 

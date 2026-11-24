@@ -1,3 +1,6 @@
+%% Author: Julie Pourtois
+% Figure S7 
+
 % Model parameters
 params = FUN_params_lowS();
 params.lambda = 0.5;

@@ -1,3 +1,6 @@
+%% Author: Julie Pourtois
+% Script creates Figure 5: Growth-maximizing plasticity for viral growth at invasion.
+
 %% Define parameters
 
 % Figure parameters
@@ -95,7 +98,6 @@ ylabel(cb, {'Growth-optimal maturation plasticity $\rho_m$'},'FontSize',fntsz-1,
 view(2)
 xlabel('Resources $R^*$ $(nmol$ $L^{-1}$)', "FontSize",fntsz, 'Interpreter', 'latex')
 ylabel('Susceptible cells $S^*$ $(cell$ $L^{-1})$', "FontSize",fntsz, 'Interpreter', 'latex')
-%subtitle('Optimal \kappa, \lambda = 0.5', "FontSize",fntsz)
 text(-0.25, 1.05, '(A)', 'Units', 'normalized','FontSize',fntsz);
 hold on
 line([params.K params.K], [min(S_range) max(S_range)], [1 1],'Color','red','LineStyle','--')
@@ -116,7 +118,6 @@ ylabel(cb, 'Growth-optimal lysis plasticity $\rho_\eta$','FontSize',fntsz-1, 'Ro
 view(2)
 xlabel('Resources $R^*$ $(nmol$ $L^{-1}$)', "FontSize",fntsz, 'Interpreter', 'latex')
 ylabel('Susceptible cells $S^*$ $(cell$ $L^{-1}$)', "FontSize",fntsz, 'Interpreter', 'latex')
-%subtitle('Optimal \alpha, \lambda = 0.5', "FontSize",fntsz)
 text(-0.25, 1.05, '(B)', 'Units', 'normalized','FontSize',fntsz);
 hold on
 line([params.K params.K], [min(S_range) max(S_range)], [1 1],'Color','red','LineStyle','--')
@@ -128,7 +129,6 @@ subplot(2,2,3)
 surf(S_grid_right,lambda_grid,maxGrowth_rhoM_Slambda)
 shading interp
 set(gca,'xscale','log')
-%set(gca,'yscale','log')
 xlim([min(S_range) max(S_range)])
 ylim([min(lambda_range) max(lambda_range)])
 clim([0 1])
@@ -137,17 +137,12 @@ ylabel(cb, 'Growth-optimal maturation plasticity $\rho_m$','FontSize',fntsz-1, '
 view(2)
 xlabel('Susceptible cells $S^*$ $(cell$ $L^{-1})$', "FontSize",fntsz, 'Interpreter', 'latex')
 ylabel('Invariance cost $\lambda$', "FontSize",fntsz, 'Interpreter', 'latex')
-%subtitle('Optimal \kappa, \lambda = 0.5', "FontSize",fntsz)
 text(-0.25, 1.05, '(C)', 'Units', 'normalized','FontSize',fntsz, 'Interpreter', 'latex');
-%hold on
-%ine([params.K params.K], [min(S_range) max(S_range)], [1 1],'Color','red','LineStyle','--')
-%text(0.7, 0, 'K', 'Units', 'normalized','FontSize',fntsz);
 
 subplot(2,2,4)
 surf(S_grid_right,lambda_grid,maxGrowth_rhoEta_Slambda)
 shading interp
 set(gca,'xscale','log')
-%set(gca,'yscale','log')
 xlim([min(S_range) max(S_range)])
 ylim([min(lambda_range) max(lambda_range)])
 clim([0 1])
@@ -156,8 +151,5 @@ ylabel(cb, 'Growth-optimal lysis rate plasticity $\rho_\eta$','FontSize',fntsz-1
 view(2)
 xlabel('Susceptible cells $S^*$ $(cell$ $L^{-1})$', "FontSize",fntsz,'Interpreter', 'latex')
 ylabel('Invariance cost $\lambda$', "FontSize",fntsz,'Interpreter', 'latex')
-%subtitle('Optimal \alpha, \lambda = 0.5', "FontSize",fntsz)
 text(-0.25, 1.05, '(D)', 'Units', 'normalized','FontSize',fntsz,'Interpreter', 'latex');
-%hold on
-%line([params.K params.K], [min(S_range) max(S_range)], [1 1],'Color','red','LineStyle','--')
 

@@ -1,3 +1,5 @@
+% Author: Julie Pourtois
+% ODEs for full model
 % Input: y vector of initial conditions [R S I1s I2s ... Ins V]
 % Params: List of parameters
 

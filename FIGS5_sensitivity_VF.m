@@ -1,4 +1,5 @@
-%% Virus-free sensitivity analysis: Latin hypercube sampling
+%% Author: Julie Pourtois
+% Figure S5: Virus-free sensitivity analysis: Latin hypercube sampling
 % Parameters of interest: omega, Sout, Rout, mu, K
 maxT = 1000;
 

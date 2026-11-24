@@ -1,3 +1,5 @@
+% ODE for virus-free model
+
 function [dndt] = FUN_ODE_RS(t,y,params)
 
 omega = params.omega; % per day, up to 2.5 

@@ -1,5 +1,8 @@
+%% Author: Julie Pourtois
+% Script creates Figure 7: Coexistence between viruses with different plasticity.
 
-% Model parameters
+%%
+%  Model parameters
 params = FUN_params_lowS();
 
 params.Sout = 10^6;
@@ -109,7 +112,7 @@ legend boxoff
 text(-0.2, 1.05, '(A)', 'Units', 'normalized','FontSize',fntsz);
 
 % Move panel up for legend
-pos=get(gca,'position');  % retrieve the current values
+pos=get(gca,'position');  
 
 pos(4)=0.73*pos(4);
 pos(2)=pos(2)+0.18; 
@@ -128,7 +131,7 @@ xlim([0 1000])
 text(-0.2, 1.05, '(B)', 'Units', 'normalized','FontSize',fntsz);
 
 % Move panel up for legend
-pos=get(gca,'position');  % retrieve the current values
+pos=get(gca,'position');  
 pos(4)=0.73*pos(4); % Change height
 pos(2)=pos(2) +0.18; % Change starting position
 set(gca,'position',pos)
@@ -150,7 +153,7 @@ colormap(ax(3), my_colors);
 clim([0 3])
 text(-0.2, 1.05, '(C)', 'Units', 'normalized','FontSize',fntsz);
 hold on;
-% Fake Legend
+
 p1 = plot(NaN, NaN, 's', 'MarkerFaceColor', my_colors(2,:), 'MarkerEdgeColor', 'none');
 p2 = plot(NaN, NaN, 's', 'MarkerFaceColor', my_colors(3,:), 'MarkerEdgeColor', 'none');
 legend([p1, p2], {'Coexistence', 'Self'}, 'Location', 'east','FontSize', 12, 'Interpreter','latex');
@@ -159,7 +162,7 @@ legend boxoff
 hold off;
 
 % Fix panel position
-pos=get(gca,'position');  % retrieve the current values
+pos=get(gca,'position'); 
 pos(4)=1.4*pos(4); % Change height
 pos(2)=-0.03; % Change starting position
 set(gca,'position',pos)

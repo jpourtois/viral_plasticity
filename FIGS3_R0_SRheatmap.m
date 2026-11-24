@@ -1,3 +1,6 @@
+%% Author: Julie Pourtois
+% Figure S3
+
 %% Define parameters
 
 % Plotting parameters

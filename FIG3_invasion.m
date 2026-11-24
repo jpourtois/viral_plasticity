@@ -1,3 +1,7 @@
+%% Author: Julie Pourtois
+
+% Script creates Figure 3: Viral plasticity maximizing R_0 at fixed susceptible cell and resource density
+
 %% Define parameters
 
 % Plotting parameters
@@ -181,7 +185,6 @@ ax(4) = subplot(2,3,4);
 plot(R_range, max_R0_rhoM_SR(:,1), 'LineStyle','--', 'LineWidth',3)
 hold on
 plot(R_range, max_R0_rhoEta_SR(:,1), 'LineStyle',':')
-%colororder(ax(4), 'gem')
 set(gca,'xscale','log')
 xlim([min(R_range) max(R_range)])
 ylim([0 1.1])
@@ -199,9 +202,6 @@ ax(5) = subplot(2,3,5);
 plot(lambda_range, max_R0_rhoM_Rlambda(R_index,:), 'LineStyle','--', 'LineWidth',3)
 hold on
 plot(lambda_range, max_R0_rhoEta_Rlambda(R_index,:), 'LineStyle',':')
-%colororder(ax(4), 'gem')
-%set(gca,'xscale','log')
-%xlim([min(R_range) max(R_range)])
 ylim([0 1.1])
 xlabel('Invariance cost, $\lambda$', "FontSize",fntsz, 'Interpreter', 'latex')
 ylabel('$\mathcal{R}_0$-maximizing plasticity', "FontSize",fntsz, 'Interpreter', 'latex')
@@ -218,9 +218,6 @@ ax(6) = subplot(2,3,6);
 plot(lambda_range, max_R0_rhoM_Rlambda(R_index,:), 'LineStyle','--', 'LineWidth',3)
 hold on
 plot(lambda_range, max_R0_rhoEta_Rlambda(R_index,:), 'LineStyle',':')
-%colororder(ax(4), 'gem')
-%set(gca,'xscale','log')
-%xlim([min(R_range) max(R_range)])
 ylim([0 1.4])
 xlabel('Invariance cost, $\lambda$', "FontSize",fntsz,'Interpreter', 'latex')
 ylabel('$\mathcal{R}_0$-maximizing plasticity', "FontSize",fntsz,'Interpreter', 'latex')

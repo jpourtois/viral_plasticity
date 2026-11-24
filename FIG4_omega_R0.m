@@ -1,6 +1,7 @@
-% This figure shows how R0-maximizing plasticity change as we vary one
-% parameter at a time.
+%% Author: Julie Pourtois
+% Script creates Figure 4: R_0-maximizing plasticity across mixing rate.
 
+%%
 % Figure settings
 set(groot, 'DefaultLineLineWidth', 2.5);
 set(groot, 'defaultAxesFontSize', 10);
@@ -12,7 +13,6 @@ params = FUN_params_lowS();
 params.n = 20;
 params.m = 1;
 params.lambda = 0.5;
-
 
 %% Analysis
 
@@ -63,8 +63,6 @@ scatter(omega_range, omega_maxR0_rhoM,'x','LineWidth', 1)
 hold on
 scatter(omega_range, omega_maxR0_rhoEta,'+','LineWidth', 1)
 set(gca,'xscale','log')
-%set(gca,'yscale','log')
-%title('Optimal \alpha for R_0')
 xlabel('Mixing rate $\omega$ $(d^{-1})$', "FontSize",ftsize,'Interpreter', 'latex')
 ylabel('$\mathcal{R}_0$-optimal plasticity', "FontSize",ftsize,'Interpreter', 'latex')
 ylim([0 1])

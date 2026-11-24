@@ -14,10 +14,6 @@ rhoEta_range = 0:0.1:0.2;
 rhoM_grid = triu(rhoM_grid); 
 rhoEta_grid = triu(rhoEta_grid); 
 
-% lower_triangle_mask = logical(tril(ones(size(rhoM_grid)), -1));
-% rhoM_grid(lower_triangle_mask) = NaN;
-% rhoEta_grid(lower_triangle_mask) = NaN;
-
 rhoM = reshape(rhoM_grid,1,[]);
 rhoEta = reshape(rhoEta_grid,1,[]);
 

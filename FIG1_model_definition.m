@@ -1,12 +1,10 @@
 
 %% Author: Tapan Goel
-% Date: 09/02/2026
-% Modified from FIG_model_v3.m
 
 % Script creates the following plots:
 % 1. maturation rate as a function of resources for different levels of
 % plasticity, without cost
-% 2. lysis rate as a function of resource for different levels of
+% 2. latent period as a function of resource for different levels of
 % plasticity, without cost
 % 3. burst size at different levels of plasticity, without cost
 % 4. maximum maturation rate as a function of cost, for different
